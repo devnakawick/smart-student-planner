@@ -31,3 +31,4 @@
 /Users/devnakawickramasinghe/Documents/GitHub/smart-student-planner/backend/obj/Debug/net8.0/backend.pdb
 /Users/devnakawickramasinghe/Documents/GitHub/smart-student-planner/backend/obj/Debug/net8.0/backend.genruntimeconfig.cache
 /Users/devnakawickramasinghe/Documents/GitHub/smart-student-planner/backend/obj/Debug/net8.0/ref/backend.dll
+/Users/devnakawickramasinghe/Documents/GitHub/smart-student-planner/backend/obj/Debug/net8.0/backend.sourcelink.json
